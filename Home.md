@@ -26,6 +26,13 @@ Example in shopify_theme/section/main-product.liquid is using section block so
       "type": "@app"
     },  
 ```
+main-product.liquid is using section block
+```
+{%- for block in section.blocks -%}
+   {%- case block.type -%}
+       {%- when '@app' -%}
+          % render block %}
+```
 ### For loop with index in Liquid
 ```
 <div class="page-width">
