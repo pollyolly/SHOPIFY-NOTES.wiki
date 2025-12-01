@@ -1,6 +1,6 @@
 ## Shopify Notes
 
-render filename (without .liquid)
+### render filename (without .liquid)
 ```
 Use to call files inside the snippet/ folder.
 
@@ -8,7 +8,7 @@ Example: shopify_theme/snippet/icon-bar.liquid
 
 {% render 'icon-bar' %}
 ```
-We cannot use @theme with section blocks
+### We cannot use @theme with section blocks
 ```
 @theme is used for files in blocks/ folder to be called in {% content_for "blocks" %}
 
@@ -25,4 +25,29 @@ Example in shopify_theme/section/main-product.liquid is using section block so
     {    
       "type": "@app"
     },  
+```
+### For loop with index in Liquid
+```
+<div class="page-width">
+        {% assign prod_title = product.metafields.custom.product_title %} "product title"
+        {% assign prod_links = product.metafields.custom.product_links %} //"link-1, link-2, link-3"
+        {% assign prod_images = product.metafields.custom.product_images %} //"image-1, image-2, image-3"
+        {% assign prod_shape = product.metafields.custom.product_shape %} "circle"
+        {% assign links = prod_links | split: "," %}
+        {% assign images = prod_images | split: "," %}
+        <p>{{ prod_title }}</p>
+        {% for item in links -%} 
+            <a href="{{ shop.url | append :item }}" style="text-decoration:none !important;">
+                {% if prod_shape == "circle" %}
+                <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
+                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;"/>
+                {% endif %}
+                {% if prod_shape == "square" %}
+                    <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
+                       style="border:1px solid #ccc;height:60px;width:60px;"/>
+
+                {% endif %}
+            </a>
+        {%- endfor %}
+</div>
 ```
