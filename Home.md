@@ -1,6 +1,6 @@
 ## Shopify Notes
 
-### render filename (without .liquid)
+### render 'filename' (without .liquid)
 ```
 Use to call files inside the snippet/ folder.
 
