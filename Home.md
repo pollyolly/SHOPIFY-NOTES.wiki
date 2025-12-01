@@ -29,10 +29,10 @@ Example in shopify_theme/section/main-product.liquid is using section block so
 ### For loop with index in Liquid
 ```
 <div class="page-width">
-        {% assign prod_title = product.metafields.custom.product_title %} "product title"
+        {% assign prod_title = product.metafields.custom.product_title %} //"product title"
         {% assign prod_links = product.metafields.custom.product_links %} //"link-1, link-2, link-3"
         {% assign prod_images = product.metafields.custom.product_images %} //"image-1, image-2, image-3"
-        {% assign prod_shape = product.metafields.custom.product_shape %} "circle"
+        {% assign prod_shape = product.metafields.custom.product_shape %} //"circle"
         {% assign links = prod_links | split: "," %}
         {% assign images = prod_images | split: "," %}
         <p>{{ prod_title }}</p>
