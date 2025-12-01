@@ -58,3 +58,5 @@ main-product.liquid is using section block
         {%- endfor %}
 </div>
 ```
+### Resource Link
+[Shopify Liquid](https://shopify.github.io/liquid/tags/iteration/)
