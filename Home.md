@@ -58,5 +58,13 @@ main-product.liquid is using section block
         {%- endfor %}
 </div>
 ```
+### To change the current theme from command line
+```
+$cd shopify_theme_dev
+$shopify theme publish 
+
+Then choose the theme to make live.
+```
+
 ### Resource Link
 [Shopify Liquid](https://shopify.github.io/liquid/tags/iteration/)
