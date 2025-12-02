@@ -51,7 +51,7 @@ sections/main-product.liquid
           {%- for block in section.blocks -%}
             {%- case block.type -%}
               {%- when 'custom-product-swatch' -%}
-                {% render 'custom_product_swatch' %}
+                {% render 'custom_product_swatch' %} //This is custom_product_swatch.liquid (without .liquid)
               {%- when '@app' -%}
                 {% render block %}
 ```
