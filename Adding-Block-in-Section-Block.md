@@ -46,5 +46,14 @@
         {%- endfor %}
 </div>
 ```
+sections/main-product.liquid
+```
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'custom-product-swatch' -%}
+                {% render 'custom_product_swatch' %}
+              {%- when '@app' -%}
+                {% render block %}
+```
 ### Resource Link
 [Adding Custom Block in Section Block](https://www.youtube.com/watch?v=ODSDFZs46PU&t=196s)
