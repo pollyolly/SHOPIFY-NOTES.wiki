@@ -55,5 +55,24 @@ sections/main-product.liquid
               {%- when '@app' -%}
                 {% render block %}
 ```
+```
+{% schema %}
+{
+  "name": "t:sections.main-product.name",
+  "tag": "section",
+  "class": "section",
+  "blocks": [
+   {
+        "type": "custom-product-swatch",
+        "name": "Custom Product Swatch",
+        "settings": [
+            {    
+            "type": "text",
+            "id": "custom-product-swatch",
+            "label": "Custom Product Swatch"
+            }    
+        ]    
+    },
+```
 ### Resource Link
 [Adding Custom Block in Section Block](https://www.youtube.com/watch?v=ODSDFZs46PU&t=196s)
