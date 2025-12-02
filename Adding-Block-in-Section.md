@@ -55,7 +55,7 @@
         {% assign images = prod_images | split: "," %}
         <p>{{ prod_title }}</p>
         {% for item in links -%} 
-            <a href="{{ shop.url | append :item }}" style="text-decoration:none !important;">
+            <a href="{{ shop.url | append :item }}" style="text-decoration:none !important;margin-right:10px;">
                 {% if prod_shape == "circle" %}
                 <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
                        style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;"/>
