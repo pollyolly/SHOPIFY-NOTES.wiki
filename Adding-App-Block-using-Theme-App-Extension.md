@@ -27,7 +27,7 @@ my_app_theme_extension/extensions/product-swatch/blocks/product_swatch.liquid
 ```
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/generate-theme-app-extension.png" height="300">
 
-Deploy changes
+Deploy changes to online app into Dev Dashboard
 ```
 $cd my_app_theme_extension/
 $shopify app deploy
