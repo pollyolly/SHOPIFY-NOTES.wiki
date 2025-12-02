@@ -1,3 +1,16 @@
+### Product Metafields
+Product metafields
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/product-1_metafields.png" height="300"/>
+
+Product images
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/product-2_images.png" height="300"/>
+
+Product metafields definition
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/product-3_metafields_definition.png" height="300"/>
+
 ### Render Block in Product
 
 /templates/product.json
