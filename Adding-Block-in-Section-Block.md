@@ -1,5 +1,10 @@
 /templates/product.json
 ```
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
         "custom-product-swatch":{
             "type": "custom-product-swatch" 
         }   
