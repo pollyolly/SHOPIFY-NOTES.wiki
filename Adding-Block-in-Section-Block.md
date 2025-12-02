@@ -16,3 +16,6 @@
         "custom-product-swatch"
       ], 
 ```
+
+### Resource Link
+[Adding Custom Block in Section Block](https://www.youtube.com/watch?v=ODSDFZs46PU&t=196s)
