@@ -1,3 +1,5 @@
+### Custom Block inside Custom Section
+
 /sections/custom_section.liquid
 ```
 {% schema %}
