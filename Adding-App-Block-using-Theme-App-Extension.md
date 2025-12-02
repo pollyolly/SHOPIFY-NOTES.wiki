@@ -41,3 +41,11 @@ App distribution. Install the application as Custom Distribution and provide the
 Copy the install link and install to your store.
 
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/shopify-partners-distribution-link.png" height="300" />
+
+```
+Take Note: Shopify App Distribution. When choosing distribution this cant be undone. You need to re-install the app to change this.
+           Public Distribution - You have to pay $19 one time store registration. This will be listed to Shopify store as Public.
+           Custom Distribution - You can share the app distribution to one organization only.
+```
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/shopify-app-distribution.png" height="300" />
