@@ -21,6 +21,30 @@
         "custom-product-swatch"
       ], 
 ```
+/snippets/custom_product_swatch.liquid 
+```
+<div class="flex">
+        {% assign prod_title = product.metafields.custom.product_title %}
+        {% assign prod_links = product.metafields.custom.product_links %}
+        {% assign prod_images = product.metafields.custom.product_images %}
+        {% assign prod_shape = product.metafields.custom.product_shape %}
+        {% assign links = prod_links | split: "," %}
+        {% assign images = prod_images | split: "," %}
+        <p>{{ prod_title }}</p>
+        {% for item in links -%} 
+            <a href="{{ shop.url | append :item }}" style="text-decoration:none !important;">
+                {% if prod_shape == "circle" %}
+                <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
+                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;"/>
+                {% endif %}
+                {% if prod_shape == "square" %}
+                    <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
+                       style="border:1px solid #ccc;height:60px;width:60px;"/>
 
+                {% endif %}
+            </a>
+        {%- endfor %}
+</div>
+```
 ### Resource Link
 [Adding Custom Block in Section Block](https://www.youtube.com/watch?v=ODSDFZs46PU&t=196s)
