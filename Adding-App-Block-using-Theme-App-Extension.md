@@ -7,6 +7,9 @@ Create Shopify App
 ```
 $npm init @shopify/app@latest
 ```
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/generate-theme-extension-reactapp.png" height="300">
+
 Create Dev Store if not exists yet
 ```
 $cd my_app_theme_extension/
