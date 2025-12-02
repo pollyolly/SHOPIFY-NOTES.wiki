@@ -1,3 +1,5 @@
+### Render Block in Product
+
 /templates/product.json
 ```
 {
@@ -46,7 +48,7 @@
         {%- endfor %}
 </div>
 ```
-sections/main-product.liquid
+/sections/main-product.liquid
 ```
           {%- for block in section.blocks -%}
             {%- case block.type -%}
