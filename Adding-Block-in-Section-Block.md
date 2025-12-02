@@ -11,6 +11,10 @@ Product metafields definition
 
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/product-3_metafields_definition.png" height="300"/>
 
+Product metafields title
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/product-4_metafields_title.png" height="300"/>
+
 ### Render Block in Product
 
 /templates/product.json
