@@ -1,5 +1,13 @@
 ### Custom Block inside Custom Section
-
+/assets/global.js
+```
+const current_prod = window.location.href;
+document.querySelectorAll(`#product-swatch a > img`).forEach(elem =>{
+    if(elem.getAttribute('data-val').includes(current_prod)){
+        elem.classList.add("product-swatch-active");
+    }    
+});
+```
 /sections/custom_section.liquid
 ```
 {% schema %}
