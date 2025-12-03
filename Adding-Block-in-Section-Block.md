@@ -43,7 +43,7 @@ Product metafields title
 /assets/global.js
 ```
 const current_prod = window.location.href;
-document.querySelectorAll(`#product-swatch a img`).forEach(elem =>{
+document.querySelectorAll(`#product-swatch a > img`).forEach(elem =>{
     if(elem.getAttribute('data-val').includes(current_prod)){
         elem.classList.add("product-swatch-active");
     }    
