@@ -39,7 +39,7 @@ main-product.liquid is using section block
 ```
 ### For loop with index in Liquid
 ```
-<div class="page-width">
+<div class="flex" id="product-swatch">
         {% assign prod_title = product.metafields.custom.product_title %} //"product title"
         {% assign prod_links = product.metafields.custom.product_links %} //"link-1, link-2, link-3"
         {% assign prod_images = product.metafields.custom.product_images %} //"image-1, image-2, image-3"
@@ -51,11 +51,11 @@ main-product.liquid is using section block
             <a href="{{ shop.url | append :item | strip_newlines }}" style="text-decoration:none !important;margin-right:10px;">
                 {% if prod_shape == "circle" %}
                 <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" 
-                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;"/>
+                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item | strip_newlines }}"/>
                 {% endif %}
                 {% if prod_shape == "square" %}
                     <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" 
-                       style="border:1px solid #ccc;height:60px;width:60px;"/>
+                       style="border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item | strip_newlines }}"/>
 
                 {% endif %}
             </a>
