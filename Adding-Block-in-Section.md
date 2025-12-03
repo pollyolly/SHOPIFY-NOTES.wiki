@@ -8,6 +8,12 @@ document.querySelectorAll(`#product-swatch a > img`).forEach(elem =>{
     }    
 });
 ```
+/assets/base.css
+```
+.product-swatch-active {
+  border: 1px solid #000 !important;
+}
+```
 /sections/custom_section.liquid
 ```
 {% schema %}
