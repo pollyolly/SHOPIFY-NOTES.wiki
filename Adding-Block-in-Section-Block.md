@@ -40,9 +40,24 @@ Product metafields title
         "custom-product-swatch"
       ], 
 ```
+/assets/global.js
+```
+const current_prod = window.location.href;
+document.querySelectorAll(`#product-swatch a img`).forEach(elem =>{
+    if(elem.getAttribute('data-val').includes(current_prod)){
+        elem.classList.add("product-swatch-active");
+    }    
+});
+```
+/assets/base.css
+```
+.product-swatch-active {
+  border: 1px solid #000 !important;
+}
+```
 /snippets/custom_product_swatch.liquid 
 ```
-<div class="flex">
+<div class="flex" id="product-swatch">
         {% assign prod_title = product.metafields.custom.product_title %}
         {% assign prod_links = product.metafields.custom.product_links %}
         {% assign prod_images = product.metafields.custom.product_images %}
@@ -53,12 +68,12 @@ Product metafields title
         {% for item in links -%} 
             <a href="{{ shop.url | append :item }}" style="text-decoration:none !important;margin-right:10px;">
                 {% if prod_shape == "circle" %}
-                <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
-                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;"/>
+                   <img src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
+                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item }}" />
                 {% endif %}
                 {% if prod_shape == "square" %}
-                    <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
-                       style="border:1px solid #ccc;height:60px;width:60px;"/>
+                    <img src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
+                       style="border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item }}" />
 
                 {% endif %}
             </a>
