@@ -46,7 +46,7 @@
     ]   
 }
 {% endschema %}
-<div class="page-width">
+<div class="flex" id="product-swatch">
         {% assign prod_title = product.metafields.custom.product_title %}
         {% assign prod_links = product.metafields.custom.product_links %}
         {% assign prod_images = product.metafields.custom.product_images %}
@@ -58,11 +58,11 @@
             <a href="{{ shop.url | append :item }}" style="text-decoration:none !important;margin-right:10px;">
                 {% if prod_shape == "circle" %}
                 <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
-                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;"/>
+                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item }}" />
                 {% endif %}
                 {% if prod_shape == "square" %}
                     <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] }}" 
-                       style="border:1px solid #ccc;height:60px;width:60px;"/>
+                       style="border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item }}" />
 
                 {% endif %}
             </a>
