@@ -67,7 +67,7 @@ main-product.liquid is using section block
 $cd shopify_theme_dev
 $shopify theme publish 
 
-Then choose the theme to make live.
+Then choose the theme to make it Live Online.
 ```
 
 ### Resource Link
