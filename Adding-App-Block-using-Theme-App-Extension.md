@@ -52,10 +52,10 @@ my_app_theme_extension/extensions/product-swatch/blocks/product_swatch.liquid
     "name": "Product Swatch",
     "target": "section",
     "settings":[],
+    "stylesheet": "product-swatch.css",
+    "javascript": "product-swatch.js"
 }
 {% endschema %}
-{{ 'product-swatch.css' | asset_url | stylesheet_tag }}
-{{ 'product-swatch.js' | asset_url | javascript_tag }}
 <div class="flex" id="product-swatch">
         {% assign prod_title = product.metafields.custom.product_title %}
         {% assign prod_links = product.metafields.custom.product_links %}
