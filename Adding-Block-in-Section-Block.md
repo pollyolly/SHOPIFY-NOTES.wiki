@@ -72,12 +72,10 @@ document.querySelectorAll(`#product-swatch a > img`).forEach(elem =>{
         {% for item in links -%} 
             <a href="{{ shop.url | append :item | strip_newlines }}" class="product-link">
                 {% if prod_shape == "circle" %}
-                   <img src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" 
-                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item | strip_newlines }}" />
+                <img src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" data-val="{{ shop.url | append:item | strip_newlines }}" height="60" width="60" style="border-radius:50%;border:1px solid #ccc;" />
                 {% endif %}
                 {% if prod_shape == "square" %}
-                    <img src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" 
-                       style="border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item | strip_newlines }}" />
+                    <img src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" data-val="{{ shop.url | append:item | strip_newlines }}" height="60" width="60" style="border:1px solid #ccc;"/>
 
                 {% endif %}
             </a>
