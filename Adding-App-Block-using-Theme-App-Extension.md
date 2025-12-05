@@ -22,10 +22,43 @@ $npm run generate extension
 
 Name: product-swatch
 ```
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/generate-theme-app-extension.png" height="300">
+
 ```
 my_app_theme_extension/extensions/product-swatch/blocks/product_swatch.liquid
 ```
-<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/generate-theme-app-extension.png" height="300">
+```
+{% schema %}
+{
+    "name": "Product Swatch",
+    "target": "section",
+    "settings":[],
+}
+{% endschema %}
+<div class="flex" id="product-swatch">
+        {% assign prod_title = product.metafields.custom.product_title %}
+        {% assign prod_links = product.metafields.custom.product_links %}
+        {% assign prod_images = product.metafields.custom.product_images %}
+        {% assign prod_shape = product.metafields.custom.product_shape %}
+        {% assign links = prod_links | split: "," %}
+        {% assign images = prod_images | split: "," %}
+        <p>{{ prod_title }}</p>
+        {% for item in links -%} 
+            <a href="{{ shop.url | append :item | strip_newlines}}" style="text-decoration:none !important;margin-right:10px;">
+                {% if prod_shape == "circle" %}
+                <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" 
+                       style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;"/>
+                {% endif %}
+                {% if prod_shape == "square" %}
+                    <image src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" 
+                       style="border:1px solid #ccc;height:60px;width:60px;"/>
+
+                {% endif %}
+            </a>
+        {%- endfor %}
+</div>
+```
 
 Deploy changes to online app into Dev Dashboard
 ```
