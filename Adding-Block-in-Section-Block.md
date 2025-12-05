@@ -54,6 +54,10 @@ document.querySelectorAll(`#product-swatch a > img`).forEach(elem =>{
 .product-swatch-active {
   border: 1px solid #000 !important;
 }
+.product-link {
+  text-decoration:none !important;
+  margin-right:10px;
+}
 ```
 /snippets/custom_product_swatch.liquid 
 ```
@@ -66,7 +70,7 @@ document.querySelectorAll(`#product-swatch a > img`).forEach(elem =>{
         {% assign images = prod_images | split: "," %}
         <p>{{ prod_title }}</p>
         {% for item in links -%} 
-            <a href="{{ shop.url | append :item | strip_newlines }}" style="text-decoration:none !important;margin-right:10px;">
+            <a href="{{ shop.url | append :item | strip_newlines }}" class="product-link">
                 {% if prod_shape == "circle" %}
                    <img src="{{ "https://cdn.shopify.com" | append: images[forloop.index0] | strip_newlines }}" 
                        style="border-radius:50%;border:1px solid #ccc;height:60px;width:60px;" data-val="{{ shop.url | append:item | strip_newlines }}" />
