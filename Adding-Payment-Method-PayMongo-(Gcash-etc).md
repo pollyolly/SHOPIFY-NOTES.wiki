@@ -30,6 +30,11 @@ Fix Issue
 Setup Paymongo API Keys (use Live Keys) in Shopify when installing the Payomongo App
 ```
 
+Paymongo Payouts
+```
+Paymongo Transfer Payouts through bank transaction
+```
+
 Resources
 
 [Paymongo Shopify Integration](https://developers.paymongo.com/docs/editing-payment-methods-on-your-checkout-page)
