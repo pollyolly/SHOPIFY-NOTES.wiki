@@ -25,10 +25,9 @@ Paymongo Succesful Setup when using it in Checkout
 
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-payment-page.png" height="300" />
 
-Some issue fix
+Fix Issue
 ```
-1. Make sure using Paymongo Test Keys for test environments
-2. Make sure activate the payment method in Paymongo
+Setup Paymongo API Keys (use Live Keys) in Shopify when installing the Payomongo App
 ```
 
 Resources
