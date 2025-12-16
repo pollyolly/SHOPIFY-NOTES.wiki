@@ -8,6 +8,10 @@ Gcash Paymongo Setup (Enable Test mode to simulate Payment in dev)
 
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-gcash.png" height="300"/>
 
+Activate Paymongo Shopify (Provide Live API Keys). Re-access by Re-installing the plugin.
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-main-apikeys.png" height="300" />
+
 Activate Gcash Payment
 
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-activate-payment-method.png" height="300">
