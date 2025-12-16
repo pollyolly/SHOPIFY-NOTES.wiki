@@ -3,6 +3,9 @@ Paymongo Registration Requirements
 1. ID Passport
 2. Online Selfie
 ```
+Activate Gcash Payment
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-activate-payment-method.png" height="300">
 
 Gcash Paymongo Setup (Enable Test mode to simulate Payment in dev)
 
@@ -11,10 +14,6 @@ Gcash Paymongo Setup (Enable Test mode to simulate Payment in dev)
 Activate Paymongo Shopify (Provide Live API Keys). Re-access by Re-installing the plugin.
 
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-main-apikeys.png" height="300" />
-
-Activate Gcash Payment
-
-<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-activate-payment-method.png" height="300">
 
 Paymongo Succesful Setup when using it in Checkout
 
