@@ -30,6 +30,8 @@ Paymongo Payouts
 Paymongo Transfer Payouts through bank transaction
 ```
 
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-bank-info.png" height="300" />
+
 Fix Issue
 ```
 Setup Paymongo API Keys (use Live Keys) in Shopify when installing the Payomongo App
