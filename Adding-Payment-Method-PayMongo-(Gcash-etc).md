@@ -40,3 +40,7 @@ Setup Paymongo API Keys (use Live Keys) in Shopify when installing the Payomongo
 Resources
 
 [Paymongo Shopify Integration](https://developers.paymongo.com/docs/editing-payment-methods-on-your-checkout-page)
+
+Alternative
+
+[Xendit](https://help.xendit.co/hc/en-us/articles/360028907851-How-can-I-integrate-my-Shopify-with-Xendit)
