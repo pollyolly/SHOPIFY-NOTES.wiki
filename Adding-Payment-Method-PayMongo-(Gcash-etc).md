@@ -16,9 +16,15 @@ Activate Gcash Payment
 
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-activate-payment-method.png" height="300">
 
-Succesful Setup
+Paymongo Succesful Setup when using it in Checkout
 
+1. Shopify: Click Pay now
 
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/shopify-paynow-button.png" height="300" />
+
+2. Paymongo: Paymongo Payment
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/paymongo-payment-page.png" height="300" />
 
 Some issue fix
 ```
