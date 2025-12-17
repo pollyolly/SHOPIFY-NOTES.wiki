@@ -1,4 +1,4 @@
-Shop Metafields
+Shop Metafields (Online Single Line Text for List)
 
 <image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/ip-banned-shop-metafields.png" height="300" />
 
