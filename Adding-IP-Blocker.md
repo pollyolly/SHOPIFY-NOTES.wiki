@@ -1,3 +1,7 @@
+Shop Metafields
+
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/ip-banned-shop-metafields.png" height="300" />
+
 layout/theme.liquid
 ```
     {% assign ip_info_api = shop.metafields.custom.ip_info_api %}
