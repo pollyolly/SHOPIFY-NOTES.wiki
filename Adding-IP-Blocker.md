@@ -42,3 +42,6 @@ layout/theme.liquid (Added above head)
         });
     </script>
 ```
+Alternative 
+
+Cloudflare WAF (Web Application Firewall) - Paid
