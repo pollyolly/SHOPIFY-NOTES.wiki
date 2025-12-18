@@ -1,6 +1,6 @@
 Shop Metafields (Online Single Line Text for List)
 
-<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/ip-banned-shop-metafields.png" height="300" />
+<image src="https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/ip-banned-shop-metafield.png" height="300" />
 
 layout/theme.liquid (Added above head)
 ```
