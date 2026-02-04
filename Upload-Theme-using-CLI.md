@@ -1,3 +1,6 @@
+### Note
+- Changes in Shopify Theme using the **Theme Settings and Sections** are also saved in the Theme File Settings in the Theme.
+- You should always save the latest Theme Changes if you are using CLI.
 ### Install Shopify Theme CLI 
 ```
 $npm install -g @shopify/cli@latest
