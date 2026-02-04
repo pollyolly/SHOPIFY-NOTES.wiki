@@ -7,6 +7,9 @@ $npm install -g @shopify/cli@latest
 $cd jmr-dev.myshopify.com/
 $shopify theme pull --store=jmr-dev.myshopify.com
 ```
+```
+You will be redirected to shopify login
+```
 ### Push Theme in Shopify (After Update)
 ```
 $cd jmr-dev.myshopify.com/
