@@ -2,8 +2,8 @@
 Product Page
 ```
 Product information:
- Width: Small
- Layout: Thumbnail
+  Width: Small
+  Layout: Thumbnail
 ```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
