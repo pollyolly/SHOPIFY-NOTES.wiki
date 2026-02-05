@@ -1,4 +1,4 @@
-### Clickable Dropdown
+### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
 ```liquid
 {% comment %}
@@ -71,4 +71,8 @@ assets/global.js
 function openWindow(url){
    window.location.href = url;
 }
+```
+### Clickable Drawer Menu
+```
+
 ```
