@@ -2,7 +2,7 @@
 Product Page
 ```
 Product information:
-  Width: Small
+   Width: Small
   Layout: Thumbnail
 ```
 ### App
@@ -10,7 +10,7 @@ Judge Me
 ```
 Cards Carousel:
   Reviews selection: Custom products
-  Select products: Choose products
+    Select products: Choose products
   No image fallback: Product image
 ```
 ### Clickable Dropdown Menu
