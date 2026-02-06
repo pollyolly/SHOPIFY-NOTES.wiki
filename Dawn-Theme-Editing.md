@@ -1,12 +1,12 @@
 ### Theme Settings: Product information
-Product Page
+Product Page - Settings
 ```
 Product information:
    Width: Small
   Layout: Thumbnail
 ```
 ### App
-Judge Me
+Judge Me - Settings
 ```
 Cards Carousel:
   Reviews selection: Custom products
@@ -14,6 +14,12 @@ Cards Carousel:
         Star Rating: 3 - 5 star only
   No image fallback: Product image
        Image ration: 4:3
+```
+### Fulfillment
+Products - Settings (Product not showing on collection)
+```
+Products: 
+  Publishing: Online Store, Point of Sale, Inbox
 ```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
