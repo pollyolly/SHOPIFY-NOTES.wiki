@@ -1,8 +1,9 @@
 ## Shopify Notes
-### Shopify Distribution
+### Shopify
 ```
 Public Distribution - You need to pay $19 dollars one time payment store. This will make the app publicly available.
 Custom Distribution - Register a Shopify store and can shared to the same one organization.
+Orders and Payments - You can only accept orders and payments on a paid plan.
 ```
 ### render 'filename' (without .liquid)
 ```
