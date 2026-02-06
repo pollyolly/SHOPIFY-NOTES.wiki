@@ -73,12 +73,6 @@ snippets/header-dropdown-menu.liquid
                           {{- 'icon-caret.svg' | inline_asset_content -}}
                         </summary>
 ```
-assets/global.js
-```js
-function openWindow(url){
-   window.location.href = url;
-}
-```
 ### Clickable Drawer Menu
 snippets/header-drawer.liquid
 ```liquid
@@ -162,4 +156,30 @@ snippets/header-drawer.liquid
                                         {{- 'icon-caret.svg' | inline_asset_content -}}
                                       </span>
                                     </summary>
+```
+### Js and Css
+assets/global.js
+```js
+function openWindow(url){ //Open Link using onclick="openWindow('')"
+   window.location.href = url;
+}
+```
+assets/base.css
+```css
+.site-nav__link:hover { /* Menu */
+   color:#1AA100 !important;
+}
+.header__menu-item:hover {
+   color: #1AA100 !important;
+}
+button:hover, .button:hover { /* Buttons */
+   background-color: #1AA100 !important;
+   color: #FFFFFF !important;
+}
+.card__heading > a:hover { /* Product Title */
+  color: #1AA100 !important;
+}
+.product-form__input--pill input[type=radio]:checked+label { /* Variant Buttons */
+  background-color: #1AA100 !important;
+}
 ```
