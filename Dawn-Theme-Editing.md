@@ -1,9 +1,16 @@
-### Product information
+### Theme Settings: Product information
 Product Page
 ```
 Product information:
   Width: Small
   Layout: Thumbnail
+```
+### App: Judge Me
+```
+Cards Carousel:
+  Reviews selection: Custom products
+  Select products: Choose products
+  No image fallback: Product image
 ```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
