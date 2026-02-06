@@ -11,6 +11,7 @@ Judge Me
 Cards Carousel:
   Reviews selection: Custom products
     Select products: Choose products
+        Star Rating: All
   No image fallback: Product image
 ```
 ### Clickable Dropdown Menu
