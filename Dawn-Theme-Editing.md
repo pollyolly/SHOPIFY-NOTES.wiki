@@ -5,7 +5,8 @@ Product information:
   Width: Small
   Layout: Thumbnail
 ```
-### App: Judge Me
+### App
+Judge Me
 ```
 Cards Carousel:
   Reviews selection: Custom products
