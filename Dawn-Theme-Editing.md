@@ -14,6 +14,7 @@ Cards Carousel:
         Star Rating: 3 - 5 star only
   No image fallback: Product image
        Image ration: 4:3
+Average rating text: disabled
 ```
 ### Fulfillment
 Products - Settings (Product not showing on collection)
