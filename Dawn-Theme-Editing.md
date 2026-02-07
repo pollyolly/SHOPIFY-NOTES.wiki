@@ -16,6 +16,10 @@ Cards Carousel:
        Image ration: 4:3
 Average rating text: disabled
 ```
+Search and Discovery
+```
+Recommendation: Add Recommendation
+```
 ### Fulfillment
 Products - Settings (Product not showing on collection)
 ```
