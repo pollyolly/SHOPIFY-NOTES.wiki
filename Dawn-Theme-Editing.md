@@ -16,7 +16,7 @@ Cards Carousel:
        Image ration: 4:3
 Average rating text: disabled
 ```
-Search and Discovery
+Search and Discovery (Related Products)
 ```
 Recommendation: Add Recommendation
 ```
