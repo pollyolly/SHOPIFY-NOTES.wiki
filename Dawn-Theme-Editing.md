@@ -24,7 +24,11 @@ Recommendation: Add Recommendation
 Products - Settings (Product not showing on collection)
 ```
 Products: 
-  Publishing: Online Store, Point of Sale, Inbox
+  In Shopify check Product -> Publishing: Online Store, Point of Sale, Inbox
+```
+Price - Settings (Compare Price not showing)
+```
+  In AutoDS check Products -> Edit -> Variants -> Edit -> Compare Price: Set Percentage (i.e. 80)
 ```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
