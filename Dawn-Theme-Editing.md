@@ -191,20 +191,61 @@ function openWindow(url){ //Open Link using onclick="openWindow('')"
 ```
 assets/base.css
 ```css
-.site-nav__link:hover { /* Menu */
+/* Author: John Mark */
+/* Theme Color, Button and Navigation */
+.site-nav__link:hover {
    color:#1AA100 !important;
+}
+.header {
+  max-width:1600px !important;
 }
 .header__menu-item:hover {
    color: #1AA100 !important;
 }
-button:hover, .button:hover { /* Buttons */
+button:hover, .button:hover {
    background-color: #1AA100 !important;
    color: #FFFFFF !important;
 }
-.card__heading > a:hover { /* Product Title */
+.card__heading > a:hover {
   color: #1AA100 !important;
 }
-.product-form__input--pill input[type=radio]:checked+label { /* Variant Buttons */
+/* Product Payment Button */
+button.shopify-payment-button__button--unbranded {
+  font-size: 0rem;
+}
+.shopify-payment-button__button--unbranded::before {
+  content: "Order Now" !important;
+  font-size: 1.6rem;
+  position: static !important;
+}
+.shopify-payment-button__button {
   background-color: #1AA100 !important;
+}
+.shopify-payment-button__button:hover {
+  background-color: #181818 !important;
+}
+.product-form__input--pill input[type=radio]:checked+label { /* Product Variant Button */
+  background-color: #1AA100 !important;
+}
+#shopify-section-template--25390546190623__1770642656549241c2 { /* Join Our Newsletter */
+  background-color: #f3f3f3;
+}
+.price__regular, .price-item--regular { /* Product Price */
+  color: #1AA100 !important;
+}
+/* Product Sale Price */
+.price__badge-sale {
+  background-color:#FF0000 !important;
+}
+.price-item--last {
+  color:#008000 !important;
+  font-weight: 600; 
+}
+.badge--bottom-left {
+  background-color:#FF0000 !important;
+}
+/* Featured Product */
+#ProductSubmitButton-template--25390546190623__featured_product_WdGq4D {
+  display: none;
 }
 ```
