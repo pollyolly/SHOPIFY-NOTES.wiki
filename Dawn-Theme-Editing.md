@@ -30,6 +30,21 @@ Price - Settings (Compare Price not showing)
 ```
   In AutoDS check Products -> Edit -> Variants -> Edit -> Compare Price: Set Percentage (i.e. 80)
 ```
+### Custom Liquid Block
+Payment Icons
+```
+<div class="payment-icons-wrapper">
+  <p style="font-size: 14px; color: #555;">Secure payments with:</p>
+  <ul style="display: flex; gap: 10px; list-style: none; padding: 0; margin: 0;">
+    {%- for type in shop.enabled_payment_types -%}
+      <li>
+        {{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
+```
+
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
 ```liquid
