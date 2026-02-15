@@ -46,9 +46,7 @@ Payment Icons
 ```
 Stock Quantity
 ```
-{% if product.available %}
-  <p style="color: #1aa100;">Only {{ product.variants.first.inventory_quantity }} left in stock!</p>
-{% endif %}
+Add in Product Information -> Block-> Inventory Status
 ```
 
 ### Clickable Dropdown Menu
