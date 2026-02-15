@@ -44,6 +44,12 @@ Payment Icons
   </ul>
 </div>
 ```
+Stock Quantity
+```
+{% if product.available %}
+  <p style="color: #1aa100;">Only {{ product.variants.first.inventory_quantity }} left in stock!</p>
+{% endif %}
+```
 
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
