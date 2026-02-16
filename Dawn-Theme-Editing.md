@@ -5,6 +5,10 @@ Product information:
    Width: Small
   Layout: Thumbnail
 ```
+Banner - Prevent image to resize
+```
+Height: Adapt to first image
+```
 ### App
 Judge Me - Settings
 ```
