@@ -253,18 +253,23 @@ button.shopify-payment-button__button--unbranded {
   color: #1AA100 !important;
 }
 /* Product Sale Price */
-.price__badge-sale {
+.price__badge-sale, .price__badge-sold-out {
   background-color:#FF0000 !important;
 }
 .price-item--last {
   color:#008000 !important;
-  font-weight: 600; 
+  font-weight: 600;
 }
 .badge--bottom-left {
   background-color:#FF0000 !important;
+}
+/* Product Inventory */
+.product__inventory > .svg-wrapper {
+  display:none !important;
 }
 /* Featured Product */
 #ProductSubmitButton-template--25390546190623__featured_product_WdGq4D {
   display: none;
 }
+/* End */
 ```
