@@ -52,7 +52,15 @@ Stock Quantity
 ```
 Add in Product Information -> Block-> Inventory Status
 ```
-
+Display Shipping Fee on Product page
+```
+{% assign prod_price = product.price_max | money_without_currency | plus: 0 %}
+{% if prod_price >= 300.00 %}
+Free Shipping on total purchase above 300 SAR
+{% else %}
+Shipping Fee is 25 SAR
+{% endif %}
+```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
 ```liquid
