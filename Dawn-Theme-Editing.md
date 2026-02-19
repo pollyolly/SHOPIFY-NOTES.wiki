@@ -111,6 +111,10 @@ Display (Sold last hour)
   }
 }
 ```
+Display (Easy Return - 1 Year warranty)
+```
+<div style="text-align:center;"><p>Easy Return - 1 Year warranty</p></div>
+```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
 ```liquid
