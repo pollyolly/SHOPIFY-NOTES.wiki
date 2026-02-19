@@ -1,5 +1,7 @@
 ### Theme Settings: Product information
 Product Page - Settings
+
+[Sample Settings](https://github.com/pollyolly/SHOPIFY-NOTES/blob/main/product-page-settings.png)
 ```
 Product information:
    Width: Medium
