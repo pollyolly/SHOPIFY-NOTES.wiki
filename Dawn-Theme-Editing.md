@@ -63,6 +63,14 @@ Shipping Fee is 25 SAR
 ```
 Display (9 People are viewing this right now)
 ```
+min = 0
+max = 100
+diff = max | minus: min
+"now" | date: "%N" -> "now" current date convert into 9 digit number sample 928616331
+"now" | date: "%N" | modulo: diff -> divide 928616331 / 100 = 9286163.31 then get remainder 31
+"now" | date: "%N" | modulo: diff | plus: min -> plus 0. 0 + 31 = 31
+```
+```
 {%- assign min = 0 -%}
 {%- assign max = 100 -%}
 {%- assign diff = max | minus: min -%}
