@@ -2,7 +2,7 @@
 Product Page - Settings
 ```
 Product information:
-   Width: Small
+   Width: Medium
   Layout: Thumbnail
 ```
 Banner - Prevent image to resize
