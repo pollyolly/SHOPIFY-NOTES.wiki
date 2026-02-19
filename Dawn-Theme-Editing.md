@@ -82,20 +82,6 @@ diff = max | minus: min
  <path d="M12.0004 15C13.6573 15 15.0004 13.6569 15.0004 12C15.0004 10.3431 13.6573 9 12.0004 9C10.3435 9 9.0004 10.3431 9.0004 12C9.0004 13.6569 10.3435 15 12.0004 15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
  </svg> {{ random_number }} People are viewing this right now </span>
 ```
-```
-/* assets/base.css */
-@keyframes blinking_effect {
-  0% { 
-    opacity: 1;
-  }
-  50% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
-  }
-}
-```
 Display (Sold last hour)
 ```
 {% assign unique_seed = product.id | append: 'now' | date: '%N' %}
@@ -110,6 +96,20 @@ Display (Sold last hour)
 	<path d="M 57.803 29.541 c -0.468 -0.294 -1.084 -0.149 -1.378 0.318 l -3.935 6.302 l -3.935 -6.302 c -0.294 -0.468 -0.911 -0.612 -1.378 -0.318 c -0.469 0.292 -0.611 0.909 -0.319 1.378 l 4.632 7.418 v 8.408 c 0 0.553 0.447 1 1 1 s 1 -0.447 1 -1 v -8.407 l 4.632 -7.419 C 58.414 30.45 58.271 29.834 57.803 29.541 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round"/>
 </g>
 </svg> {{ sold_count }} sold in last {{last_hour}} hour</span>
+```
+```
+/* assets/base.css */
+@keyframes blinking_effect {
+  0% { 
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
 ```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
