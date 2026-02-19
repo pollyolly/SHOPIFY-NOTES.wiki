@@ -275,6 +275,9 @@ button:hover, .button:hover {
 .card__heading > a:hover {
   color: #1AA100 !important;
 }
+.footer-block__details-content {
+  font-size:1.4rem;
+}
 /* Product Payment Button */
 button.shopify-payment-button__button--unbranded {
   font-size: 0rem;
@@ -317,6 +320,18 @@ button.shopify-payment-button__button--unbranded {
 /* Featured Product */
 #ProductSubmitButton-template--25390546190623__featured_product_WdGq4D {
   display: none;
+}
+/* Animations */
+@keyframes blinking_effect {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 /* End */
 ```
