@@ -95,7 +95,7 @@ Display (Sold last hour)
 	<path d="M 37.37 47.745 c -3.189 0 -5.783 -2.399 -5.783 -5.347 V 30.389 c 0 -0.552 0.448 -1 1 -1 c 0.552 0 1 0.448 1 1 v 12.008 c 0 1.846 1.697 3.347 3.783 3.347 s 3.783 -1.502 3.783 -3.347 V 30.389 c 0 -0.552 0.448 -1 1 -1 c 0.552 0 1 0.448 1 1 v 12.008 C 43.154 45.346 40.559 47.745 37.37 47.745 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round"/>
 	<path d="M 57.803 29.541 c -0.468 -0.294 -1.084 -0.149 -1.378 0.318 l -3.935 6.302 l -3.935 -6.302 c -0.294 -0.468 -0.911 -0.612 -1.378 -0.318 c -0.469 0.292 -0.611 0.909 -0.319 1.378 l 4.632 7.418 v 8.408 c 0 0.553 0.447 1 1 1 s 1 -0.447 1 -1 v -8.407 l 4.632 -7.419 C 58.414 30.45 58.271 29.834 57.803 29.541 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round"/>
 </g>
-</svg> {{ sold_count }} sold in last {{last_hour}} hour</span>
+</svg> {{ sold_count }} sold in last {{last_hour}} hours</span>
 ```
 ```
 /* assets/base.css */
@@ -113,7 +113,7 @@ Display (Sold last hour)
 ```
 Display (Easy Return - 1 Year warranty)
 ```
-<div style="text-align:center;"><p>Easy Return - 1 Year warranty</p></div>
+<div style="text-align:center;color:red;"><p>Easy Return - 1 Year warranty</p></div>
 ```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
