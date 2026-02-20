@@ -117,6 +117,39 @@ Display (Easy Return - 1 Year warranty)
 <p>Easy Return - 1 Year warranty</p>
 </div>
 ```
+Display Custom Heading (h2) in Homepage
+```
+Richtext Editor:
+    Heading: Small
+```
+```
+/* Heading Design */
+h2.rich-text__heading {
+  color:#008000 !important;
+}
+@media (min-width: 1100px) {
+h2.rich-text__heading::before {
+    display: inline-block;
+    content: " ";
+    height: 0;
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-right: 20rem solid #347928;
+    justify-self: stretch;
+    vertical-align: middle;
+}
+h2.rich-text__heading::after {
+    display: inline-block;
+    content: " ";
+    height: 0;
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-left: 20rem solid #347928;
+    justify-self: stretch;
+    vertical-align: middle;
+}
+}
+```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
 ```liquid
