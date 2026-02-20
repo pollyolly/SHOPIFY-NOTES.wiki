@@ -113,7 +113,9 @@ Display (Sold last hour)
 ```
 Display (Easy Return - 1 Year warranty)
 ```
-<div style="text-align:center;color:red;"><p>Easy Return - 1 Year warranty</p></div>
+<div style="text-align:center;color:red;border:1px solid #d6d6d3;border-radius:5px;">
+<p>Easy Return - 1 Year warranty</p>
+</div>
 ```
 ### Clickable Dropdown Menu
 snippets/header-dropdown-menu.liquid
