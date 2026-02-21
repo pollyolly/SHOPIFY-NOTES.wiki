@@ -151,6 +151,9 @@ h2.rich-text__heading::after {
 }
 ```
 ### Clickable Dropdown Menu
+```
+Using onclick=""
+```
 snippets/header-dropdown-menu.liquid
 ```liquid
 {% comment %}
@@ -219,6 +222,9 @@ snippets/header-dropdown-menu.liquid
                         </summary>
 ```
 ### Clickable Drawer Menu
+```
+Using onclick=""
+```
 snippets/header-drawer.liquid
 ```liquid
 {% comment %}
