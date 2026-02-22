@@ -63,7 +63,7 @@ Free Shipping on total purchase above 300 SAR
 Shipping Fee is 25 SAR
 {% endif %}
 ```
-Display (9 People are viewing this right now)
+Display (9 People are viewing this right now) - Not Recommended for PDP
 ```
 "now" | date: "%N" -> "now" current date convert into 9 digit number sample 928616331
 "now" | date: "%N" | modulo: 100 -> divide 928616331 / 100 = 9286163.31 then get remainder 31
@@ -76,7 +76,7 @@ Display (9 People are viewing this right now)
  <path d="M12.0004 15C13.6573 15 15.0004 13.6569 15.0004 12C15.0004 10.3431 13.6573 9 12.0004 9C10.3435 9 9.0004 10.3431 9.0004 12C9.0004 13.6569 10.3435 15 12.0004 15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
  </svg> {{ random_number }} People are viewing this right now </span></div>
 ```
-Display (Sold last hour)
+Display (Sold last hour) - Not Recommended for PDP
 ```
 {% assign unique_seed = product.id | append: 'now' | date: '%N' %}
 {% assign sold_count = unique_seed | modulo: 10 | plus: 1 %}
