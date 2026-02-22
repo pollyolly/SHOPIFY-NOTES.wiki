@@ -311,7 +311,6 @@ function openWindow(url){ //Open Link using onclick="openWindow('')"
 ```
 assets/base.css
 ```css
-/* Author: John Mark */
 /* Theme Color, Button and Navigation */
 .site-nav__link:hover {
    color:#1AA100 !important;
@@ -322,6 +321,9 @@ assets/base.css
 .header__menu-item:hover {
    color: #1AA100 !important;
 }
+.header__inline-menu {
+  letter-spacing: 0rem;
+}
 button:hover, .button:hover {
    background-color: #1AA100 !important;
    color: #FFFFFF !important;
@@ -331,6 +333,38 @@ button:hover, .button:hover {
 }
 .footer-block__details-content {
   font-size:1.4rem;
+}
+.collection__view-all > .button:hover {
+    background-color: #000 !important;
+}
+.collection__view-all > .button {
+    background-color: #1aa100;
+}
+/* Heading Design*/
+h2.rich-text__heading {
+  color:#008000 !important;
+}
+@media (min-width: 1100px) {
+h2.rich-text__heading::before {
+    display: inline-block;
+    content: " ";
+    height: 0;
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-right: 20rem solid #347928;
+    justify-self: stretch;
+    vertical-align: middle;
+}
+h2.rich-text__heading::after {
+    display: inline-block;
+    content: " ";
+    height: 0;
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-left: 20rem solid #347928;
+    justify-self: stretch;
+    vertical-align: middle;
+}   
 }
 /* Product Payment Button */
 button.shopify-payment-button__button--unbranded {
