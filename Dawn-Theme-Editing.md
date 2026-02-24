@@ -144,6 +144,26 @@ h2.rich-text__heading::after {
 }
 }
 ```
+### Tracking Order 
+```
+<form method="get" action="#" id="TrackingForm" accept-charset="UTF-8" class="tracking-number-form">
+  <label for="tracking-number" class="tracking-number-label">Tracking number:</label>
+  <input type="text" required id="tracking-number" name="number" value="" placeholder="e.g. RC123456789UA" class="tracking-number-input">
+  <input type="button" class="tracking-number-button" value="Track my order" onclick="productTracking">
+</form>
+```
+js
+```
+/* Tracking Number */
+function productTracking(){
+    var tracking_number = document.getElementById('tracking-number').value.trim();
+    if (tracking_number.length < 5) { 
+        alert('Invalid tracking number. Please check your Tracking Number.');
+    } else {
+        window.open('https://t.17track.net/en#nums=' + tracking_number);
+    }    
+}
+```
 ### Clickable Dropdown Menu
 ```
 Using onclick=""
@@ -339,6 +359,22 @@ button:hover, .button:hover {
 }
 .collection__view-all > .button {
     background-color: #1aa100;
+}
+/* Tracking Number */
+.tracking-number-form {
+  display:flex;
+  flex-direction: column;
+}
+.tracking-number-label {
+   font-size: 2.5rem;
+}
+.tracking-number-input {
+   padding:10px;
+}
+.tracking-number-button {
+  padding: 10px;
+  background-color:#1aa100;
+
 }
 /* Heading Design*/
 h2.rich-text__heading {
