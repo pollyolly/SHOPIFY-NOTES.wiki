@@ -366,15 +366,24 @@ button:hover, .button:hover {
   flex-direction: column;
 }
 .tracking-number-label {
-   font-size: 2.5rem;
+   font-size:1.5rem;
 }
 .tracking-number-input {
-   padding:10px;
+   padding:1.5rem;
+   font-size:1.5rem;
+}
+.tracking-number-button:hover {
+   background-color:#181818;
+   color:#fff;
 }
 .tracking-number-button {
+  letter-spacing: .07rem;
+  font-size:1em;
+  font-weight:500;
+  margin-top:20px;
   padding: 10px;
   background-color:#1aa100;
-
+  border:1px solid #000;
 }
 /* Heading Design*/
 h2.rich-text__heading {
