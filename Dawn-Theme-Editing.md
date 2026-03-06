@@ -360,6 +360,9 @@ button:hover, .button:hover {
 .collection__view-all > .button {
     background-color: #1aa100;
 }
+/* Remove Big Check when Loading */
+.cart-notification__heading .icon-checkmark { display: none; }
+.cart-notification.active .icon.icon-checkmark { display: block; }
 /* Tracking Number */
 .tracking-number-form {
   display:flex;
