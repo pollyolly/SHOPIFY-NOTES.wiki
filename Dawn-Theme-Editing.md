@@ -322,7 +322,7 @@ snippets/header-drawer.liquid
                                       </span>
                                     </summary>
 ```
-### Js and Css
+#### Js and Css
 assets/global.js
 ```js
 function openWindow(url){ //Open Link using onclick="openWindow('')"
