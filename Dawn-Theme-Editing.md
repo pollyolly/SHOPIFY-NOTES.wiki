@@ -471,7 +471,7 @@ button.shopify-payment-button__button--unbranded {
 }
 /* End */
 ```
-### Set Max Quantity to 3 (Product and Cart)
+### Set Product Max Quantity to 3 (Product and Cart)
 main-product.liquid
 ```liquid
 <quantity-input class="quantity" data-url="{{ product.url }}" data-section="{{ section.id }}">
