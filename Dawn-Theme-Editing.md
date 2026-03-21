@@ -473,7 +473,7 @@ button.shopify-payment-button__button--unbranded {
 ```
 ### Set Max Quantity to 3 (Product and Cart)
 main-product.liquid
-```
+```liquid
 <quantity-input class="quantity" data-url="{{ product.url }}" data-section="{{ section.id }}">
                       <button class="quantity__button" name="minus" type="button">
                         <span class="visually-hidden">
@@ -514,7 +514,7 @@ main-product.liquid
                     </quantity-input>
 ```
 main-cart-items.liquid
-```
+```liquid
 <quantity-input class="quantity cart-quantity">
                               {% assign can_update_quantity = item.instructions.can_update_quantity | default: true %}
                               <button
